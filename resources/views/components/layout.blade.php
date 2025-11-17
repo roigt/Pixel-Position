@@ -24,9 +24,9 @@
                 <a href="#">Companies</a>
             </div>
             @auth
-                <div>
+                <div class="space-x-3 font-bold ">
                     <a href="/jobs/create">Post a Job</a>
-                    <x-forms.button form="logOut" type="submit">Log Out</x-forms.button>
+                    <x-forms.button form="logOut" type="submit" class="hover:cursor-pointer">Log Out</x-forms.button>
                 </div>
             @endauth
 
